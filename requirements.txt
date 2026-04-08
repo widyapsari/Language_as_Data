@@ -1,0 +1,34 @@
+#Access to Twitter developer API# 
+
+ACCESS_TOKEN = '1595874300468264960-MW2f01pzBgTbxgOpknQkiG9uKpAZrV'
+ACCESS_SECRET = 'd5mvoFDwa7o2Ax9Iu9GUyprCIwzsLqYR6fbNQ1iR3Y7x9'
+API_KEY = 'VjSIV3C3C3Rx4j5OMv5pbd4F7'
+API_SECRET = 'sHzikX9fzCVrTFxGIeS3WFDfPrlnGW79gqMZVt2OXEkzk4Nm2e'
+
+To obtain these keys you need to register yourself in website 
+developer.twitter.com and request for elevated profile. 
+You may need to provide details and the reasons for your request. 
+
+# Modules to install #
+
+tweepy
+json
+csv
+sys
+pandas
+stanza
+string
+numpy
+glob
+os.path
+random
+combinations
+sklearn.metrics
+requests
+matplotlib
+networkx
+collections
+sklearn.feature_extraction.text
+sklearn.cluster 
+wordcloud
+nltk
